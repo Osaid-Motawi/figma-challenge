@@ -11,7 +11,7 @@
   --color-body: #333333;
   --color-purple: #6c4fd8;
   --color-pill: #ebe7f6;
-  --color-role: #6e6e80;
+  --color-role: #5b5b69; /* darkened to meet WCAG AA (4.5:1) on the lavender pill */
 
   /* Typography */
   --font-base: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
@@ -187,6 +187,10 @@ img {
 
   .hero__title {
     font-size: clamp(3rem, 6vw, 4rem);
+  }
+
+  .hero__showcase-img {
+    max-width: 640px; /* fill the column better on tablet */
   }
 }
 
