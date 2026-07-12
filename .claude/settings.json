@@ -40,6 +40,18 @@
             "statusMessage": "Inspecting command..."
           }
         ]
+      },
+      {
+        "matcher": "Bash(git commit *)",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/test-before-commit.sh\"",
+            "timeout": 120,
+            "statusMessage": "Running tests before commit..."
+          }
+        ]
       }
     ]
   }
