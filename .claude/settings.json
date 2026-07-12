@@ -12,6 +12,35 @@
           }
         ]
       }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/syntax-check.sh\"",
+            "timeout": 30,
+            "statusMessage": "Checking JavaScript/TypeScript syntax...",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/bash-inspect.sh\"",
+            "timeout": 5,
+            "statusMessage": "Inspecting command..."
+          }
+        ]
+      }
     ]
   }
 }
